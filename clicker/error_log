@@ -1,0 +1,15 @@
+[15-Jun-2025 10:33:53 UTC] PHP Notice:  Undefined variable: conn in /home/bd7dq8s8khiu/public_html/invitees.barrancocairo.com/clicker/view.php on line 10
+[15-Jun-2025 10:33:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/bd7dq8s8khiu/public_html/invitees.barrancocairo.com/clicker/view.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/bd7dq8s8khiu/public_html/invitees.barrancocairo.com/clicker/view.php on line 10
+[15-Jun-2025 14:19:01 UTC] PHP Notice:  Undefined variable: conn in /home/bd7dq8s8khiu/public_html/invitees.barrancocairo.com/clicker/view.php on line 10
+[15-Jun-2025 14:19:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/bd7dq8s8khiu/public_html/invitees.barrancocairo.com/clicker/view.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/bd7dq8s8khiu/public_html/invitees.barrancocairo.com/clicker/view.php on line 10
+[19-Jun-2025 08:18:28 UTC] PHP Notice:  Undefined variable: conn in /home/bd7dq8s8khiu/public_html/invitees.barrancocairo.com/clicker/view.php on line 10
+[19-Jun-2025 08:18:28 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/bd7dq8s8khiu/public_html/invitees.barrancocairo.com/clicker/view.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/bd7dq8s8khiu/public_html/invitees.barrancocairo.com/clicker/view.php on line 10
